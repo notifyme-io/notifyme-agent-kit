@@ -1,0 +1,18 @@
+{
+  "name": "notify-me",
+  "owner": {
+    "name": "Notify Me! Software, Ltd.",
+    "email": "support@notify-me.io"
+  },
+  "metadata": {
+    "description": "Official Notify Me! (Shopify back-in-stock & pre-order app) plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "notify-me",
+      "source": "./",
+      "description": "Shopify back-in-stock, pre-order, wishlist and low-stock alerts: MCP server + merchant-job skill.",
+      "category": "ecommerce"
+    }
+  ]
+}
