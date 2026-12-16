@@ -1,6 +1,6 @@
 {
   "name": "notify-me",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Notify Me! for Shopify: back-in-stock alerts, pre-orders, wishlist and low-stock. Connects the Notify Me! MCP server (settings, widgets, demand analytics) and adds a skill that maps merchant jobs to the right tool.",
   "author": {
     "name": "Notify Me! Software, Ltd.",

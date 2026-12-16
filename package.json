@@ -1,6 +1,6 @@
 {
   "name": "@notify-me/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Notify Me! for Shopify (back in stock, pre-order, wishlist, low stock): read-only Public API CLI and MCP client config for AI agents.",
   "keywords": [
     "shopify",
